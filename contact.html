@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This page includes a contact form and socials/locations">
+    <meta name="keywords" content="Contact, Email, Phone, Google Maps, Locations">
+    <title> Brew Heaven Cafè </title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.ico">
+    <style>
+        label {
+            float :left;
+            width:112px;
+            padding-right:10px;
+            text-align: right;
+        }
+        input {
+            margin-left: 1em;
+            margin-bottom:.5em;
+            width: 220px;
+        }
+        input[type="checkbox"]{
+            width:15px;
+        }
+        main {
+            background-image: url(https://suddencoffee.com/wp-content/uploads/2024/02/Coffee-Bean-Grading.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+
+        }
+        h1{
+            color: #c4b6a6;
+        }
+        #button {  
+            padding: 3px 2px;
+            border: none;
+            background: #6f4e37;
+            color: white;
+            cursor: pointer;
+            border-radius: 2px;
+            width: 80px;
+            margin-left: 122px;
+        }
+
+        .required {
+            font-weight: bold;
+            color: red;
+
+        }
+    
+        .form {
+            margin-top:15px ;
+            margin-left:205px;
+            margin-right: 15px;
+            padding: 20px;
+            border: 1px solid #5f4c33;
+            background: #c4b6a6;
+            height: 785px;
+            min-width: 50%;
+        }
+        header p {
+            position: relative;
+            top: 40%;
+            text-align: center;
+        }
+        ul {
+            list-style: none;
+        }
+        li{
+            display: inline-block;
+        }
+       
+         #aside {
+            margin-left: 5px;
+            background-color: #c4b6a6;
+            width: 182px;
+            height: 100%;     
+            float: left;
+            padding-left: 5px;
+            border: 2px solid #5f4c33; 
+        }
+
+    </style>
+    </head>
+<body>
+
+    <header> 
+    <img style="float:left;" src="images/logoimage.png" alt="logo" width="120">
+    <div class="logo"> Brew Heaven Cafè </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li id="active"><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+            <h1>Contact Information </h1>
+            
+            <aside id="aside"> 
+                <h2>Locations</h2>
+                <h3>Sligo</h3>  
+                <p>Phone: 353490000
+                </p> 
+                <iframe
+                    width="95%"
+                    height="80px"
+                    src="https://www.google.com/maps/place/Sligo/@54.2683749,-8.4807301,13z/data=!3m1!4b1!4m6!3m5!1s0x485ee9b5677caee9:0xa00c7a997317380!8m2!3d54.2722602!4d-8.4761792!16zL20vMDJzanZ4?entry=ttu&g_ep=EgoyMDI2MDQwOC4wIKXMDSoASAFQAw%3D%3D"
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+                <h3>Galway</h3>  
+                <p>Phone: 353490000
+                </p> 
+                <iframe
+                    width="95%"
+                    height="80px"
+                    src="https://www.google.com/maps/place/Galway/@53.2839115,-9.0487465,12z/data=!3m1!4b1!4m6!3m5!1s0x485b93955a2d5bff:0x32b1b440a495281!8m2!3d53.274001!4d-9.0512662!16zL20vMG1fX3o?entry=ttu&g_ep=EgoyMDI2MDQwOC4wIKXMDSoASAFQAw%3D%3D"
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+                <h3>Donegal</h3>  
+                <p>Phone: 353490000
+                </p> 
+                <iframe
+                    width="95%"
+                    height="80px"
+                    src="https://maps.app.goo.gl/HT2qFB3iCKeHxQY59"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+                <h3>Leitrim</h3>  
+                <p>Phone: 353490000
+                </p> 
+                <iframe
+                    width="95%"
+                    height="80px"
+                    src="https://maps.app.goo.gl/HT2qFB3iCKeHxQY59"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </aside>
+
+        </section>
+
+        <section Class="form">
+            <h3>Please eneter the following information: </h3>
+            <form action="http:/foo.com" method="put">
+                <label for="full_name">Full Name:<span class="required">*</span></label>
+                <input type="text" name="full_name" id="full_name" required placeholder="Jane Smith"><br>
+                <label for="email">Email:<span class="required">*</span></label>
+                <input type="email" name="email" id="email" required placeholder="JaneSmith@example.com"><br>
+                <label for="number">Phone:</label>
+                <input type="number" name="number" id="number" required placeholder="+353 87 123 4567"><br>
+                <label for="gender">Gender:</label>
+                <fieldset>
+                    <input type="checkbox" id="mgender" name="gender" value="male">Male <br>
+                    <input type="checkbox" id="fgender" name="gender" value="female">Female <br>
+                    <input type="checkbox" id="ogender" name="gender" value="other" checked> Other <br>
+                    </fieldset><br>
+                <label for="internet">Heard of us:</label>
+                <fieldset>
+                    <input type="checkbox" id="internet" name="internet" value="internet" checked>Online(Advertsement) <br>
+                    <input type="checkbox" id="socialmedia" name="socialmedia" value="socialmedia">Social Media <br>
+                    <input type="checkbox" id="friend" name="friend" value="friend">Friend<br>
+                    <input type="checkbox" id="Other" name="Other" value="Other">Other<br>
+                </fieldset> <br>
+                <label for="message">Query:<span class="required">*</span></label>
+                <textarea cols="40" rows="6" id="message" name="message" placeholder="Your message must be less than 200 characters" data-maxlength="200"></textarea><br>
+                <input type="submit" name="submit" id="sbutton" value="submit">
+                <input type="reset" name="reset" id="rbutton" value="reset"> 
+            </form>
+            <p style="margin-left: 138px"> <span class="required">*</span> <em> indicates a required field </em></p>
+
+        </section>
+    </main>
+
+<footer>    
+    <p>&copy;2026 Brew Heaven Cafè</p> 
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</footer>
+
+</body>
+
+
+
+</html>
